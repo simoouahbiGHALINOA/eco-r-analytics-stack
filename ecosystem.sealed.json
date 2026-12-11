@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-r-analytics-stack",
+  "iv": "1XJVwrT6tjfzaoH1",
+  "authTag": "lLxPUMVQbJcIYJdzDZxMeA",
+  "ciphertext": "MYoWwTFwLWMYOceqKs490TIG9NsSNHZJW6vi8rCLHmR_-kKllD9uhzlBwO0Tl3GD1hGanrGpmU6qds5ZmRrv44xpJoIPlTKKBpusJ_BS4WYzUVE_zCBpyo7yoSN0un2nogvdLYyRceKa69On7h_uYtuT9m601xamMnb9YZP8mkJgriWUUO5BzxbT9yeVQZLzlETfft9OLqMcxcVSwMA4afF5nYWhF1GLnbjdDCysCoUH2z9qWYf1K7Momk5g-7U7yL66n0WpJVYfPA20dL1sPqk_NNmlQsdT969NC3aF3mu87T8xK_76pRYifQS-UYRhZMjW0pXm8R9hQushnNtUwB89wG-EsrjRcBSd7CEbftrvt4KvrBa3aEF8sqfMbMb2bgutSQafwdi01wcvYyY5X_mcWg2Q5VIhLSNVtMAjOXGINP8FOk9yCO0yv1qGPWbfn3AVdJzC_R4mHVjvPpfqUCfrB6sJFRyL058N4eq12QnCxRz8zQWNnu6W_mVRoc079p6yjp__RLYSSiscxL_s1uzBRjJmLD2tpCFrN7fIcsmxT6r40m_IGihtcnYHkQhTbV7p-RC9dU3GQwvEjsQLOkldv2WIt4jSQ6Jo-_4YKBgVxAvymDPxJxtd7KdVaIloYzsfqwZ79hwYnN7M3R2PH5UcYdvNklQNDy843e7Tl-vyJ-P1FMkEqti0SI0WFQVM9zuKRfpLpOgHrLEo2_6EU1vn_Ada8ButwmmqVWWTdFonImXmdQ",
+  "encryptedAt": "2026-12-11T10:33:16.733Z"
+}
