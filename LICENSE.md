@@ -1,3 +1,13 @@
+<!-- ECO-SYS PROJECT LICENSE HEADER START -->
+<div align="center">
+
+**eco-r-analytics-stack | ECO-SYS | MIT**
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-r-analytics-stack) | [README](https://github.com/simoouahbiGHALINOA/eco-r-analytics-stack#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-r-analytics-stack/blob/main/LICENSE.md)
+
+</div>
+<!-- ECO-SYS PROJECT LICENSE HEADER END -->
+
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                    ECO-SYS LICENSE HEADER                     -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -88,7 +98,7 @@ The GitHub owner of this repository is **simoouahbiGHALINOA**. ECO was initiated
 
 - **Repository owner profile:** [simoouahbiGHALINOA](https://github.com/simoouahbiGHALINOA)
 - **ECO creator profile:** [simoouahbiGHALINOA](https://github.com/simoouahbiGHALINOA)
-- **This repository:** [simoouahbiGHALINOA.github.io](https://github.com/simoouahbiGHALINOA/simoouahbiGHALINOA.github.io)
+- **This repository:** [eco-r-analytics-stack](https://github.com/simoouahbiGHALINOA/eco-r-analytics-stack)
 - **ECO website:** [www.0661619230.com](https://www.0661619230.com)
 
 These details identify the repository and ECO's origin. They do not claim ownership of GitHub, third-party services, or work independently created by other people.
