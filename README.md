@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-r-analytics-stack) | [README](https://github.com/simoouahbiGHALINOA/eco-r-analytics-stack#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-r-analytics-stack/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🗃️ R Analytics Stack
+
+**About 📊:** R Analytics Stack is an ECO-SYS project concept for 📈 Languages and application stacks, documented in a dedicated repository.
+
+🧰 **Website:** [https://simoouahbighalinoa.github.io/eco-r-analytics-stack/](https://simoouahbighalinoa.github.io/eco-r-analytics-stack/)
+
+**Contribute 🧅:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+🦒 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
